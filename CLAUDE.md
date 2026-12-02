@@ -19,6 +19,12 @@ Personal professional portfolio of Arthur Norat. A static site in three language
 - Rules for new markup: one `<h1>` per page, headings in order, links (`<a class="btn">`) for navigation, `alt` text in all three languages, `width`/`height` on images.
 - The visible site content is in EN / PT-BR / ES (that is the product). Code, comments, commit messages and docs are in English.
 
+## README
+The root `README.md` is a personal introduction that points to the live
+site: who Arthur is and his highlights, in English and Portuguese. This
+overrides the global README rule and the `/readme` skill: no features, setup
+or technical details there; those belong in this file.
+
 ## Working mode (authorized by Arthur on 2026-11-17)
 For Steps 03–06 Claude delivered the site end to end and tested it itself, instead of stopping for review after each step. This overrides the default "one step, then stop" rule of the global instructions, with these limits:
 - **Git**: Claude may `git add` and `git commit` (small Conventional Commits, English). Claude never runs `git push` or any history-rewriting command; Arthur pushes after checking the result.

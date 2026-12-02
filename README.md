@@ -4,102 +4,60 @@
 
 <a name="english"></a>
 
-# Arthur Norat — Portfolio
+# Arthur Norat
 
-Personal professional portfolio, available in English, Brazilian Portuguese and Spanish. Live at https://arthurnorat.github.io/portfolio/
+**Apple and Backend Developer** · São Paulo, Brazil
 
-Built with [Eleventy](https://www.11ty.dev/): the structure is written once in templates, and the text of each language lives in its own data file.
+**[See my portfolio](https://arthurnorat.github.io/portfolio/)** ·
+[LinkedIn](https://www.linkedin.com/in/arthurnorat/) ·
+[GitHub](https://github.com/arthurnorat)
 
-## Structure
+I build apps for Apple platforms with Swift and backends with Java and Spring
+Boot.
 
-```
-.
-├── src/
-│   ├── _data/              # languages, site info, projects and one text file per language (i18n/)
-│   ├── _includes/          # layout, partials and the GSoC article per language
-│   ├── index.njk           # home page template (generated in 3 languages)
-│   ├── gsoc2025.njk        # GSoC 2025 write-up template (generated in 3 languages)
-│   └── sitemap.njk, robots.njk
-├── style.css               # single stylesheet shared by all pages
-├── assets/                 # images and self-hosted fonts
-├── eleventy.config.js      # Eleventy configuration
-├── .github/workflows/      # deploy to GitHub Pages
-└── docs/steps/             # study documents, one per step (in Portuguese)
-```
+I study Software Engineering at Estácio and work as a Judiciary Analyst, with
+a degree in Law. That background gave me analytical thinking, attention to
+detail and a strong sense of responsibility, and I apply them to every system
+I build, from the API to the app.
 
-The generated site goes to `_site/` (not versioned) as `/`, `/pt-br/` and `/es/`.
+## Highlights
 
-## Run locally
-
-Requires Node 18 or newer.
-
-```bash
-npm install
-```
-
-```bash
-npm start
-```
-
-Then open http://localhost:8080. To only generate the site into `_site/`, run `npm run build`.
-
-## Content
-
-- Texts: `src/_data/i18n/` (one file per language). Projects: `src/_data/projects.json`.
-- Email and resume buttons appear when `email` and `resume` are filled in `src/_data/site.json`.
-
-## Deploy
-
-On every push to `main`, a GitHub Actions workflow builds the site and publishes it with GitHub Pages. In the repository settings, Pages must use **GitHub Actions** as its source.
+- **[Home Budget](https://github.com/arthurnorat/home-budget-api)**: a
+  household budget system with a Spring Boot API and web, macOS, iOS and
+  Android clients.
+- **[MenuBarTimer](https://github.com/arthurnorat/menu-bar-timer)**: a
+  Pomodoro timer that lives in the macOS menu bar.
+- **[Google Summer of Code
+  2025](https://arthurnorat.github.io/portfolio/gsoc2025.html)**: a Parental
+  Control feature for the VLC iOS app, with VideoLAN.
 
 ---
 
 <a name="português"></a>
 
-# Arthur Norat — Portfólio
+# Arthur Norat
 
-Portfólio profissional pessoal, disponível em inglês, português do Brasil e espanhol. No ar em https://arthurnorat.github.io/portfolio/
+**Desenvolvedor Apple e Backend** · São Paulo, Brasil
 
-Feito com [Eleventy](https://www.11ty.dev/): a estrutura é escrita uma vez em modelos, e o texto de cada idioma fica em um arquivo de dados próprio.
+**[Veja meu portfólio](https://arthurnorat.github.io/portfolio/pt-br/)** ·
+[LinkedIn](https://www.linkedin.com/in/arthurnorat/) ·
+[GitHub](https://github.com/arthurnorat)
 
-## Estrutura
+Crio apps para as plataformas Apple com Swift e back-ends com Java e Spring
+Boot.
 
-```
-.
-├── src/
-│   ├── _data/              # idiomas, dados do site, projetos e um arquivo de texto por idioma (i18n/)
-│   ├── _includes/          # layout, partes reutilizáveis e o artigo do GSoC por idioma
-│   ├── index.njk           # modelo da página inicial (gerado em 3 idiomas)
-│   ├── gsoc2025.njk        # modelo do texto sobre o GSoC 2025 (gerado em 3 idiomas)
-│   └── sitemap.njk, robots.njk
-├── style.css               # única folha de estilo, usada por todas as páginas
-├── assets/                 # imagens e fontes hospedadas no próprio site
-├── eleventy.config.js      # configuração do Eleventy
-├── .github/workflows/      # deploy no GitHub Pages
-└── docs/steps/             # documentos de estudo, um por etapa (em português)
-```
+Curso Engenharia de Software na Estácio e sou Analista Judiciário, formado em
+Direito. Essa trajetória me deu raciocínio analítico, atenção aos detalhes e
+um forte senso de responsabilidade, que aplico em cada sistema que construo,
+da API ao aplicativo.
 
-O site gerado vai para `_site/` (não versionado) como `/`, `/pt-br/` e `/es/`.
+## Destaques
 
-## Rodar localmente
-
-Requer Node 18 ou mais recente.
-
-```bash
-npm install
-```
-
-```bash
-npm start
-```
-
-Depois abra http://localhost:8080. Para apenas gerar o site em `_site/`, rode `npm run build`.
-
-## Conteúdo
-
-- Textos: `src/_data/i18n/` (um arquivo por idioma). Projetos: `src/_data/projects.json`.
-- Os botões de e-mail e currículo aparecem quando `email` e `resume` são preenchidos em `src/_data/site.json`.
-
-## Deploy
-
-A cada push na `main`, um workflow do GitHub Actions gera o site e o publica com o GitHub Pages. Nas configurações do repositório, o Pages precisa usar **GitHub Actions** como fonte.
+- **[Home Budget](https://github.com/arthurnorat/home-budget-api)**: um
+  sistema de orçamento doméstico com uma API em Spring Boot e clientes web,
+  macOS, iOS e Android.
+- **[MenuBarTimer](https://github.com/arthurnorat/menu-bar-timer)**: um timer
+  Pomodoro que vive na barra de menus do macOS.
+- **[Google Summer of Code
+  2025](https://arthurnorat.github.io/portfolio/pt-br/gsoc2025.html)**: uma
+  função de Controle Parental para o app VLC iOS, com a VideoLAN.
